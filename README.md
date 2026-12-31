@@ -1,0 +1,1 @@
+# awesome-faceless-ai-video-2026
